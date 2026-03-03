@@ -1,0 +1,7 @@
+/* Tailwind가 모든 스타일을 담당 — App.css는 전역 보정만 */
+#root {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
